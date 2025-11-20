@@ -1,12 +1,65 @@
 # 🐼 Hustle Widget AI - Comprehensive Documentation
 
+[![Version](https://img.shields.io/badge/version-18.0.0-blue.svg)](https://github.com/CrazySwami/hustle-elementor)
+[![WordPress](https://img.shields.io/badge/WordPress-6.4%2B-blue.svg)](https://wordpress.org/)
+[![Elementor](https://img.shields.io/badge/Elementor-3.18%2B-pink.svg)](https://elementor.com/)
+[![PHP](https://img.shields.io/badge/PHP-8.0%2B-purple.svg)](https://php.net/)
+[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 ## Overview
 
 **Hustle Widget AI** is a WordPress plugin that uses AI (OpenAI, Anthropic, Google Gemini) to generate fully functional Elementor widgets on-demand. Instead of manually coding widgets, you describe what you want in plain English, and the AI generates production-ready PHP code that integrates seamlessly with Elementor.
 
 **Version:** 18.0.0  
 **Author:** Hustle Inc  
+**Repository:** [github.com/CrazySwami/hustle-elementor](https://github.com/CrazySwami/hustle-elementor)  
 **Last Updated:** November 19, 2025
+
+---
+
+## 🚀 Quick Start
+
+### Installation
+
+1. **Clone the repository:**
+   ```bash
+   cd wp-content/plugins/
+   git clone https://github.com/CrazySwami/hustle-elementor.git
+   ```
+
+2. **Activate the plugin:**
+   - Go to WordPress Admin → Plugins
+   - Find "Hustle Widget AI"
+   - Click "Activate"
+
+3. **Configure API Keys:**
+   - Go to WordPress Admin → Hustle AI → Settings
+   - Add your API key(s):
+     - OpenAI: Get from [platform.openai.com](https://platform.openai.com/api-keys)
+     - Anthropic: Get from [console.anthropic.com](https://console.anthropic.com/)
+     - Google Gemini: Get from [aistudio.google.com](https://aistudio.google.com/app/apikey)
+   - Select your preferred model
+   - Click "Save Settings"
+
+4. **Generate Your First Widget:**
+   - Go to WordPress Admin → Hustle AI → Widget Library
+   - Enter a prompt: "Create a modern pricing card with hover effects"
+   - Click "Generate Widget"
+   - Wait for the AI to generate your widget
+   - Refresh the page to see it in the library
+
+5. **Use in Elementor:**
+   - Open any page in Elementor
+   - Search for your widget name in the widget panel
+   - Drag and drop onto the page
+   - Customize using the controls
+
+### Requirements
+
+- WordPress 6.4 or higher
+- Elementor 3.18 or higher
+- PHP 8.0 or higher
+- At least one AI API key (OpenAI, Anthropic, or Google Gemini)
 
 ---
 
@@ -864,9 +917,11 @@ class Hustle_Widget_123 extends \Elementor\Widget_Base {
 
 ## 🤝 Contributing
 
+We welcome contributions! Here's how you can help:
+
 ### Reporting Issues
 
-When reporting bugs, include:
+Found a bug? [Open an issue](https://github.com/CrazySwami/hustle-elementor/issues/new) and include:
 1. WordPress version
 2. Elementor version
 3. PHP version
@@ -875,18 +930,31 @@ When reporting bugs, include:
 6. Generated code (from Code Inspector)
 7. Error messages from browser console and PHP logs
 
+### Submitting Pull Requests
+
+1. Fork the repository
+2. Create a feature branch: `git checkout -b feature/amazing-feature`
+3. Make your changes
+4. Test thoroughly
+5. Commit: `git commit -m "Add amazing feature"`
+6. Push: `git push origin feature/amazing-feature`
+7. Open a Pull Request
+
 ### Code Style
 
 - Follow WordPress Coding Standards
 - Use tabs for indentation
 - Document complex logic with comments
 - Keep functions focused and single-purpose
+- Add PHPDoc blocks for all functions
 
 ---
 
 ## 📄 License
 
-This plugin is proprietary software owned by Hustle Inc.
+This plugin is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+Copyright (c) 2025 Hustle Inc
 
 ---
 
@@ -895,12 +963,24 @@ This plugin is proprietary software owned by Hustle Inc.
 - **Elementor Team:** For the excellent widget API
 - **OpenAI, Anthropic, Google:** For powerful AI models
 - **WordPress Community:** For the robust plugin ecosystem
+- **Contributors:** Thank you to everyone who has contributed to this project!
 
 ---
 
 ## 📞 Support
 
-For support, contact: [Your Support Email]
+- **Issues:** [GitHub Issues](https://github.com/CrazySwami/hustle-elementor/issues)
+- **Discussions:** [GitHub Discussions](https://github.com/CrazySwami/hustle-elementor/discussions)
+- **Documentation:** [README.md](https://github.com/CrazySwami/hustle-elementor/blob/main/README.md)
+
+---
+
+## ⭐ Show Your Support
+
+If you find this plugin helpful, please consider:
+- Starring the repository on [GitHub](https://github.com/CrazySwami/hustle-elementor)
+- Sharing it with other WordPress developers
+- Contributing improvements or bug fixes
 
 ---
 
